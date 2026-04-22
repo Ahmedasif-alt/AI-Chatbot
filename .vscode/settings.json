@@ -1,0 +1,7 @@
+{
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\min gw 64bit\\mingw64\\bin;${env:PATH}"
+  },
+  "C_Cpp.default.compilerPath": "C:\\min gw 64bit\\mingw64\\bin\\gcc.exe",
+  "C_Cpp.default.intelliSenseMode": "gcc-x64"
+}
